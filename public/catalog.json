@@ -1,0 +1,119 @@
+{
+  "clips": [
+    {
+      "id": "clock",
+      "title": "You Can Keep the Clock",
+      "channel": "Harlan Dusk",
+      "status": "publicado",
+      "release": "2026-12-20",
+      "time": "",
+      "youtube": "https://youtu.be/pcwXbtEXUhA",
+      "duration": "3:57",
+      "cover": "clock.jpg"
+    },
+    {
+      "id": "porch",
+      "title": "The Porch Light Stays On",
+      "channel": "Harlan Dusk",
+      "status": "publicado",
+      "release": "2026-12-23",
+      "time": "",
+      "youtube": "https://youtu.be/3CeOitZB-GQ",
+      "duration": "4:15",
+      "cover": "porch.jpg"
+    },
+    {
+      "id": "wipers",
+      "title": "The Wipers Keep Time",
+      "channel": "Harlan Dusk",
+      "status": "publicado",
+      "release": "2026-12-27",
+      "time": "14:00",
+      "youtube": "https://youtu.be/GT4ywngZhps",
+      "duration": "4:35",
+      "cover": "wipers.jpg"
+    },
+    {
+      "id": "marks",
+      "title": "Leave the Marks",
+      "channel": "Harlan Dusk",
+      "status": "programado",
+      "release": "2026-12-30",
+      "time": "21:00",
+      "youtube": "https://youtu.be/LyT2LqzlHms",
+      "duration": "5:19",
+      "cover": "marks.jpg"
+    },
+    {
+      "id": "booth",
+      "title": "The Booth by the Door",
+      "channel": "Harlan Dusk",
+      "status": "programado",
+      "release": "2027-01-03",
+      "time": "14:00",
+      "youtube": "https://youtu.be/cArcoCKUU5s",
+      "duration": "5:28",
+      "cover": "booth.jpg"
+    },
+    {
+      "id": "sunday",
+      "title": "Sunday at Six",
+      "channel": "Harlan Dusk",
+      "status": "programado",
+      "release": "2027-01-06",
+      "time": "21:00",
+      "youtube": "https://youtu.be/AjxEH1vtxdM",
+      "duration": "4:52",
+      "cover": "sunday.jpg"
+    },
+    {
+      "id": "river",
+      "title": "The River Don’t Keep Books",
+      "channel": "Silas Vance",
+      "status": "publicado",
+      "release": "2026-12-28",
+      "time": "19:00",
+      "youtube": "https://youtu.be/d5mRA8CmpL4",
+      "duration": "3:30",
+      "cover": "river.jpg"
+    },
+    {
+      "id": "wind",
+      "title": "That Ain’t the Wind",
+      "channel": "Silas Vance",
+      "status": "programado",
+      "release": "2026-12-31",
+      "time": "18:00",
+      "youtube": "https://youtu.be/GO0I-cB_KrM",
+      "duration": "5:07",
+      "cover": "wind.jpg"
+    },
+    {
+      "id": "tires",
+      "title": "Four Good Tires",
+      "channel": "Silas Vance",
+      "status": "programado",
+      "release": "2027-01-04",
+      "time": "19:00",
+      "youtube": "https://youtu.be/21P3E7tZPis",
+      "duration": "4:58",
+      "cover": "tires.jpg"
+    },
+    {
+      "id": "match",
+      "title": "The Unburned Match",
+      "channel": "Silas Vance",
+      "status": "producao",
+      "release": "2027-01-07",
+      "time": "18:00",
+      "youtube": "",
+      "duration": "3:47",
+      "cover": "match.jpg",
+      "coverPreview": true,
+      "approved": 4,
+      "totalScenes": 7,
+      "transitionsApproved": 14,
+      "transitionsTotal": 14
+    }
+  ]
+}
