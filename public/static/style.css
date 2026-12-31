@@ -38,3 +38,6 @@ main,section,.live-panel,.live-grid,.live-grid>article,.render-watch,.render-inf
 
 /* Active render reference thumbnail */
 .active-preview{display:flex;align-items:center;gap:12px;margin:3px 0 14px;padding:9px;background:#101217;border:1px solid #272d36;border-radius:9px;min-width:0}.active-preview img{width:clamp(96px,24vw,136px);height:auto;max-height:82px;object-fit:contain;background:#000;border-radius:6px;flex:none}.active-preview figcaption{display:flex;flex-direction:column;gap:4px;min-width:0}.active-preview figcaption strong{font-size:12px}.active-preview figcaption small{font-size:11px;color:var(--muted);line-height:1.35}
+
+/* Keep the studio lockup contained at every sidebar width and zoom level. */
+.brand{width:100%;max-width:100%;min-width:0;gap:10px;padding:0 4px 23px;letter-spacing:.075em;font-size:16px;line-height:1.05}.brand>div{flex:1 1 0;min-width:0;overflow-wrap:anywhere}.brand>div>span{display:block;color:var(--accent)}.brand small{font-size:8px;letter-spacing:.08em;line-height:1.25;margin-top:5px;white-space:normal;overflow-wrap:normal}.brand .brand-mark{width:52px;height:52px;flex:0 0 52px;max-width:100%;object-fit:contain}@media(max-width:880px){.brand{font-size:15px;gap:9px;padding-left:3px;padding-right:3px}.brand .brand-mark{width:43px;height:43px;flex-basis:43px}.brand small{font-size:8px}}
