@@ -32,3 +32,9 @@ main,section,.live-panel,.live-grid,.live-grid>article,.render-watch,.render-inf
  .render-notice{padding:12px;line-height:1.4}.section-title{min-width:0}.section-title>div{min-width:0}.section-title .pill{flex:none}
  .search{width:100%;max-width:100%;min-width:0}.catalog-title{flex-wrap:wrap;gap:10px}.filters select{max-width:100%}
 }
+
+/* P_ADS identity and independent batch progress */
+.brand .brand-mark{width:52px;height:52px;flex:none;object-fit:contain;background:#000;border-radius:10px;box-shadow:none;display:block}.batch-progress{margin:16px 0 2px;padding:13px 0 0;border-top:1px solid var(--line)}.batch-heading{display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:12px;color:var(--muted);margin-bottom:8px}.batch-heading strong{font-size:17px;color:#d3f62e;white-space:nowrap;font-variant-numeric:tabular-nums}.batch-meter{height:7px}.batch-meter span{background:linear-gradient(90deg,#90cc28,#d3f62e)}.batch-progress small{display:block;color:var(--muted);font-size:11px;margin-top:8px;line-height:1.5}@media(max-width:880px){.brand .brand-mark{width:40px;height:40px}}
+
+/* Active render reference thumbnail */
+.active-preview{display:flex;align-items:center;gap:12px;margin:3px 0 14px;padding:9px;background:#101217;border:1px solid #272d36;border-radius:9px;min-width:0}.active-preview img{width:clamp(96px,24vw,136px);height:auto;max-height:82px;object-fit:contain;background:#000;border-radius:6px;flex:none}.active-preview figcaption{display:flex;flex-direction:column;gap:4px;min-width:0}.active-preview figcaption strong{font-size:12px}.active-preview figcaption small{font-size:11px;color:var(--muted);line-height:1.35}
