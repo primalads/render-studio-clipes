@@ -26,18 +26,38 @@ document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',(
 document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));draw()}));
 $('search').addEventListener('input',draw);$('sort').addEventListener('change',draw);$('menuToggle').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
 
-// Alerts are enabled by a user gesture; browser auto-play policy requires it.
-let alertAudio=null,alertEnabled=false,alertReady=false,seenRenderEvents=new Set();
+// Sound defaults on; browsers may require the first real interaction to unlock audio.
+const alertPrefKey='renderStudioSoundEnabled';
+function readAlertPref(){try{return localStorage.getItem(alertPrefKey)!=='off'}catch(e){return true}}
+let alertAudio=null,alertEnabled=readAlertPref(),alertReady=false,seenRenderEvents=new Set();
 const alertButton=$('alertToggle');
-async function toggleAlerts(){
- if(!alertEnabled){
-  try{const Audio=window.AudioContext||window.webkitAudioContext;if(Audio){alertAudio=alertAudio||new Audio();await alertAudio.resume()}}catch(e){}
-  alertEnabled=true; alertButton.textContent='🔔 Alertas ativados';alertButton.classList.add('alerts-on');
-  if('Notification' in window&&Notification.permission==='default'){try{await Notification.requestPermission()}catch(e){}}
-  toast('Alertas ativados para esta aba.');beep();
- }else{alertEnabled=false;alertButton.textContent='🔕 Ativar alertas';alertButton.classList.remove('alerts-on');toast('Som silenciado. Os avisos na tela continuam.')}
+function paintAlertButton(){
+ if(!alertButton)return;
+ alertButton.textContent=alertEnabled?'🔊 Alertas ativados':'🔕 Ativar alertas';
+ alertButton.classList.toggle('alerts-on',alertEnabled);
+ alertButton.setAttribute('aria-pressed',String(alertEnabled));
+ alertButton.title=alertEnabled?'Desativar aviso sonoro':'Ativar aviso sonoro';
 }
-function beep(){if(!alertEnabled||!alertAudio)return;try{let t=alertAudio.currentTime;for(let i=0;i<2;i++){const o=alertAudio.createOscillator(),g=alertAudio.createGain();o.type='sine';o.frequency.value=i?880:660;g.gain.setValueAtTime(0,t+i*.18);g.gain.linearRampToValueAtTime(.12,t+i*.18+.02);g.gain.exponentialRampToValueAtTime(.001,t+i*.18+.16);o.connect(g).connect(alertAudio.destination);o.start(t+i*.18);o.stop(t+i*.18+.17)}}catch(e){}}
+async function unlockAlertAudio(){
+ if(!alertEnabled)return;
+ try{const Audio=window.AudioContext||window.webkitAudioContext;if(Audio){alertAudio=alertAudio||new Audio();if(alertAudio.state!=='running')await alertAudio.resume()}}catch(e){}
+}
+async function toggleAlerts(){
+ alertEnabled=!alertEnabled;
+ try{localStorage.setItem(alertPrefKey,alertEnabled?'on':'off')}catch(e){}
+ paintAlertButton();
+ if(alertEnabled){
+  await unlockAlertAudio();
+  if('Notification' in window&&Notification.permission==='default'){try{await Notification.requestPermission()}catch(e){}}
+  toast('Aviso sonoro ativado.');beep();
+ }else{toast('Som silenciado. Os avisos na tela continuam.')}
+}
+function unlockOnInteraction(e){if(e.target!==alertButton&&!alertButton?.contains(e.target))void unlockAlertAudio()}
+document.addEventListener('pointerup',unlockOnInteraction,true);
+document.addEventListener('keydown',unlockOnInteraction,true);
+document.addEventListener('click',unlockOnInteraction,true);
+paintAlertButton();
+function beep(){if(!alertEnabled||!alertAudio||alertAudio.state!=='running')return;try{let t=alertAudio.currentTime;for(let i=0;i<2;i++){const o=alertAudio.createOscillator(),g=alertAudio.createGain();o.type='sine';o.frequency.value=i?880:660;g.gain.setValueAtTime(0,t+i*.18);g.gain.linearRampToValueAtTime(.12,t+i*.18+.02);g.gain.exponentialRampToValueAtTime(.001,t+i*.18+.16);o.connect(g).connect(alertAudio.destination);o.start(t+i*.18);o.stop(t+i*.18+.17)}}catch(e){}}
 function checkRenderAlerts(events){events=events||[];if(!alertReady){events.forEach(e=>seenRenderEvents.add(e.id));alertReady=true;return}for(let e of events){if(seenRenderEvents.has(e.id))continue;seenRenderEvents.add(e.id);if(seenRenderEvents.size>600)seenRenderEvents=new Set(events.map(x=>x.id));const title=e.outcome==='success'?'Render concluído!':e.outcome==='error'?'Render apresentou erro':'Render saiu da fila';toast(title+' · '+e.name);const old=document.getElementById('renderNotice');if(old){old.hidden=false;old.textContent=title+' · '+e.name+' · '+(e.time||'').split('T').pop()}beep();if(alertEnabled&&'Notification' in window&&Notification.permission==='granted'){try{new Notification(title,{body:e.name+' · '+e.model,tag:'render-'+e.id,icon:'/covers/silas.png'})}catch(err){}}}}
 alertButton?.addEventListener('click',toggleAlerts);
 
