@@ -42,6 +42,80 @@ function checkRenderAlerts(events){events=events||[];if(!alertReady){events.forE
 alertButton?.addEventListener('click',toggleAlerts);
 
 load();monitor();setInterval(monitor,15000);setInterval(load,30000);
-let renderList=[];
-async function loadRenders(){try{const r=await fetch('/api/renders',{cache:'no-store'});if(!r.ok)return;const x=await r.json(),list=Array.isArray(x.renders)?x.renders:[];const old=document.getElementById('renderSelect').value;const key=list.map(v=>v.id).join(',');if(key===renderList.map(v=>v.id).join(','))return;renderList=list;const sel=document.getElementById('renderSelect');sel.replaceChildren();if(!list.length){sel.add(new Option('Aguardando vídeo...',''));}else{for(const v of list){sel.add(new Option(v.name.replaceAll('/',' · ')+' · '+new Date(v.created).toLocaleString('pt-BR'),v.id));}if(list.some(v=>v.id===old))sel.value=old;}document.getElementById('renderPlay').disabled=!list.length;document.getElementById('renderCount').textContent=list.length+' '+(list.length===1?'vídeo':'vídeos');}catch(e){}}
-document.getElementById('renderPlay').addEventListener('click',()=>{const id=document.getElementById('renderSelect').value;const v=renderList.find(v=>v.id===id);if(!v)return;const player=document.getElementById('renderPlayer');player.hidden=false;player.src='/api/render?id='+encodeURIComponent(id);player.play().catch(()=>{});document.getElementById('renderVideoStatus').textContent=v.model+' · '+v.name;});loadRenders();setInterval(loadRenders,15000);
+// The selected file and loaded video share an immutable ID; refresh never changes a loaded player.
+let renderList=[],selectedRender=null,playingRender=null,renderListPending=false;
+const renderSelect=$('renderSelect'),renderPlay=$('renderPlay'),renderPlayer=$('renderPlayer'),renderVideoStatus=$('renderVideoStatus');
+const renderLabel=v=>v.name.replaceAll('/',' · ')+' · '+new Date(v.created).toLocaleString('pt-BR');
+const fileLabel=v=>v.model+' · '+v.name;
+function showSelectedRender(){
+ const v=selectedRender;const available=!!v&&renderList.some(x=>x.id===v.id);
+ renderPlay.disabled=!available;
+ if(playingRender&&v?.id===playingRender.id)return;
+ renderVideoStatus.textContent=v?(available?'Selecionado: '+fileLabel(v)+' — clique em Assistir.':'Fora dos renders recentes. Selecione outro arquivo.'):'Aguardando vídeos concluídos.';
+}
+function unloadRender(){
+ playingRender=null;
+ renderPlayer.pause();
+ renderPlayer.removeAttribute('src');
+ renderPlayer.load();
+ renderPlayer.hidden=true;
+}
+async function loadRenders(){
+ if(renderListPending)return;
+ renderListPending=true;
+ try{
+  const r=await fetch('/api/renders',{cache:'no-store'});if(!r.ok)return;
+  const x=await r.json(),list=Array.isArray(x.renders)?x.renders:[];
+  const oldId=renderSelect.value;
+  const oldRecord=selectedRender||renderList.find(v=>v.id===oldId)||playingRender;
+  const key=list.map(v=>v.id).join(',');
+  if(key===renderList.map(v=>v.id).join(',')&&renderSelect.options.length&&(!list.length||selectedRender))return;
+  renderList=list;
+  // Retain the exact previous selection even if it has dropped out of the newest-ten list.
+  selectedRender=list.find(v=>v.id===oldId)||((oldId&&oldRecord?.id===oldId)?oldRecord:null)||list[0]||null;
+  renderSelect.replaceChildren();
+  for(const v of list)renderSelect.add(new Option(renderLabel(v),v.id));
+  if(selectedRender&&!list.some(v=>v.id===selectedRender.id)){
+   renderSelect.add(new Option(renderLabel(selectedRender)+' (fora dos recentes)',selectedRender.id));
+  }
+  if(!selectedRender)renderSelect.add(new Option('Aguardando vídeo...',''));
+  renderSelect.value=selectedRender?.id||'';
+  $('renderCount').textContent=list.length+' '+(list.length===1?'vídeo':'vídeos');
+  // Never leave a different scene visible beneath the dropdown.
+  if(playingRender&&playingRender.id!==selectedRender?.id)unloadRender();
+  showSelectedRender();
+ }catch(e){}finally{renderListPending=false}
+}
+renderSelect.addEventListener('change',()=>{
+ const id=renderSelect.value;
+ const next=renderList.find(v=>v.id===id)||(selectedRender?.id===id?selectedRender:null);
+ if(playingRender&&id!==playingRender.id)unloadRender();
+ selectedRender=next||null;
+ showSelectedRender();
+});
+renderPlay.addEventListener('click',()=>{
+ const id=renderSelect.value;
+ const v=renderList.find(v=>v.id===id);if(!v)return;
+ if(playingRender?.id!==id||renderPlayer.error){
+  unloadRender();
+  selectedRender=v;
+  playingRender=v;
+  renderPlayer.src='/api/render?id='+encodeURIComponent(id);
+  renderPlayer.hidden=false;
+ }
+ if(!renderPlayer.paused){renderVideoStatus.textContent='Arquivo em reprodução: '+fileLabel(v);return;}
+ renderVideoStatus.textContent='Carregando: '+fileLabel(v);
+ renderPlayer.play().catch(()=>{
+  if(playingRender?.id===id)renderVideoStatus.textContent='Arquivo: '+fileLabel(v)+' — pressione reproduzir no player.';
+ });
+});
+renderPlayer.addEventListener('loadedmetadata',()=>{
+ if(playingRender&&renderSelect.value===playingRender.id)renderVideoStatus.textContent='Arquivo em reprodução: '+fileLabel(playingRender);
+});
+renderPlayer.addEventListener('playing',()=>{
+ if(playingRender&&renderSelect.value===playingRender.id)renderVideoStatus.textContent='Arquivo em reprodução: '+fileLabel(playingRender);
+});
+renderPlayer.addEventListener('error',()=>{
+ if(playingRender&&renderSelect.value===playingRender.id&&renderPlayer.getAttribute('src'))renderVideoStatus.textContent='Não foi possível reproduzir: '+fileLabel(playingRender)+' — tente novamente ou selecione outro render.';
+});
+loadRenders();setInterval(loadRenders,15000);
