@@ -41,3 +41,12 @@ main,section,.live-panel,.live-grid,.live-grid>article,.render-watch,.render-inf
 
 /* Keep the studio lockup contained at every sidebar width and zoom level. */
 .brand{width:100%;max-width:100%;min-width:0;gap:10px;padding:0 4px 23px;letter-spacing:.075em;font-size:16px;line-height:1.05}.brand>div{flex:1 1 0;min-width:0;overflow-wrap:anywhere}.brand>div>span{display:block;color:var(--accent)}.brand small{font-size:8px;letter-spacing:.08em;line-height:1.25;margin-top:5px;white-space:normal;overflow-wrap:normal}.brand .brand-mark{width:52px;height:52px;flex:0 0 52px;max-width:100%;object-fit:contain}@media(max-width:880px){.brand{font-size:15px;gap:9px;padding-left:3px;padding-right:3px}.brand .brand-mark{width:43px;height:43px;flex-basis:43px}.brand small{font-size:8px}}
+
+/* Completed render review: explicit labels plus colors, per browser. */
+#renderSelect.render-new,#renderSelect option.render-new{color:#f0b34f;background-color:#191b20}
+#renderSelect.render-opened,#renderSelect option.render-opened{color:#8bde9e;background-color:#191b20}
+#renderSelect.render-new{border-color:#b78335}
+#renderSelect.render-opened{border-color:#4f9a64}
+.render-review-legend{display:flex;gap:16px;flex-wrap:wrap;margin:8px 0 0;font-size:12px;color:var(--muted)}
+.render-review-legend .render-new{color:#f0b34f}
+.render-review-legend .render-opened{color:#8bde9e}

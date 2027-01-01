@@ -67,7 +67,39 @@ let renderList=[],selectedRender=null,playingRender=null,renderListPending=false
 const renderSelect=$('renderSelect'),renderPlay=$('renderPlay'),renderPlayer=$('renderPlayer'),renderVideoStatus=$('renderVideoStatus');
 const renderLabel=v=>v.name.replaceAll('/',' · ')+' · '+new Date(v.created).toLocaleString('pt-BR');
 const fileLabel=v=>v.model+' · '+v.name;
+// Per-browser history. IDs identify each individual version, not only its scene number.
+const openedRenderKey='render-studio.opened-renders.v1';
+let openedRenderIds=new Set();
+try{const saved=JSON.parse(localStorage.getItem(openedRenderKey)||'[]');if(Array.isArray(saved))openedRenderIds=new Set(saved.filter(id=>typeof id==='string'));}catch(e){}
+function styleRenderOption(option){
+ const id=option.value;if(!id)return;
+ const opened=openedRenderIds.has(id);
+ option.className=opened?'render-opened':'render-new';
+ option.textContent=(opened?'[\u2713 ABERTO] ':'[NOVO] ')+option.dataset.renderLabel;
+}
+function makeRenderOption(v,suffix=''){
+ const option=new Option('',v.id);
+ option.dataset.renderLabel=renderLabel(v)+suffix;
+ styleRenderOption(option);
+ return option;
+}
+function refreshRenderHistory(){
+ for(const option of renderSelect.options)styleRenderOption(option);
+ renderSelect.classList.toggle('render-opened',openedRenderIds.has(renderSelect.value));
+ renderSelect.classList.toggle('render-new',!!renderSelect.value&&!openedRenderIds.has(renderSelect.value));
+}
+function markRenderOpened(id){
+ if(!id||openedRenderIds.has(id))return;
+ openedRenderIds.add(id);
+ try{localStorage.setItem(openedRenderKey,JSON.stringify([...openedRenderIds]));}catch(e){}
+ refreshRenderHistory();
+}
+window.addEventListener('storage',event=>{
+ if(event.key!==openedRenderKey)return;
+ try{const saved=JSON.parse(event.newValue||'[]');if(Array.isArray(saved)){openedRenderIds=new Set(saved);refreshRenderHistory();}}catch(e){}
+});
 function showSelectedRender(){
+ refreshRenderHistory();
  const v=selectedRender;const available=!!v&&renderList.some(x=>x.id===v.id);
  renderPlay.disabled=!available;
  if(playingRender&&v?.id===playingRender.id)return;
@@ -94,9 +126,9 @@ async function loadRenders(){
   // Retain the exact previous selection even if it has dropped out of the newest-ten list.
   selectedRender=list.find(v=>v.id===oldId)||((oldId&&oldRecord?.id===oldId)?oldRecord:null)||list[0]||null;
   renderSelect.replaceChildren();
-  for(const v of list)renderSelect.add(new Option(renderLabel(v),v.id));
+  for(const v of list)renderSelect.add(makeRenderOption(v));
   if(selectedRender&&!list.some(v=>v.id===selectedRender.id)){
-   renderSelect.add(new Option(renderLabel(selectedRender)+' (fora dos recentes)',selectedRender.id));
+   renderSelect.add(makeRenderOption(selectedRender,' (fora dos recentes)'));
   }
   if(!selectedRender)renderSelect.add(new Option('Aguardando vídeo...',''));
   renderSelect.value=selectedRender?.id||'';
@@ -130,9 +162,11 @@ renderPlay.addEventListener('click',()=>{
  });
 });
 renderPlayer.addEventListener('loadedmetadata',()=>{
+ if(playingRender&&renderSelect.value===playingRender.id)markRenderOpened(playingRender.id);
  if(playingRender&&renderSelect.value===playingRender.id)renderVideoStatus.textContent='Arquivo em reprodução: '+fileLabel(playingRender);
 });
 renderPlayer.addEventListener('playing',()=>{
+ if(playingRender&&renderSelect.value===playingRender.id)markRenderOpened(playingRender.id);
  if(playingRender&&renderSelect.value===playingRender.id)renderVideoStatus.textContent='Arquivo em reprodução: '+fileLabel(playingRender);
 });
 renderPlayer.addEventListener('error',()=>{
