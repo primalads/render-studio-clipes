@@ -83,10 +83,79 @@ function makeRenderOption(v,suffix=''){
  styleRenderOption(option);
  return option;
 }
+// Mobile uses an HTML picker because Android's native select ignores option colors.
+const mobileRenderPicker=document.createElement('div');
+mobileRenderPicker.className='mobile-render-picker';
+const mobileRenderToggle=document.createElement('button');
+mobileRenderToggle.type='button';
+mobileRenderToggle.className='mobile-render-toggle';
+mobileRenderToggle.setAttribute('aria-expanded','false');
+mobileRenderToggle.setAttribute('aria-controls','mobileRenderChoices');
+const mobileRenderChoices=document.createElement('div');
+mobileRenderChoices.id='mobileRenderChoices';
+mobileRenderChoices.className='mobile-render-choices';
+mobileRenderChoices.hidden=true;
+mobileRenderChoices.setAttribute('role','group');
+mobileRenderChoices.setAttribute('aria-label','Renders concluídos');
+mobileRenderPicker.append(mobileRenderToggle,mobileRenderChoices);
+renderSelect.after(mobileRenderPicker);
+renderSelect.parentElement.classList.add('has-mobile-render-picker');
+function closeMobileRenderPicker(focus=false){
+ mobileRenderChoices.hidden=true;mobileRenderToggle.setAttribute('aria-expanded','false');
+ if(focus)mobileRenderToggle.focus();
+}
+mobileRenderToggle.addEventListener('click',()=>{
+ const open=mobileRenderChoices.hidden;
+ mobileRenderChoices.hidden=!open;
+ mobileRenderToggle.setAttribute('aria-expanded',String(open));
+});
+document.addEventListener('click',event=>{
+ if(!mobileRenderPicker.contains(event.target))closeMobileRenderPicker();
+});
+mobileRenderPicker.addEventListener('keydown',event=>{
+ if(event.key==='Escape'){event.preventDefault();closeMobileRenderPicker(true);}
+});
+function mobileRenderText(button,option){
+ const opened=openedRenderIds.has(option.value);
+ button.classList.toggle('render-opened',!!option.value&&opened);
+ button.classList.toggle('render-new',!!option.value&&!opened);
+ const status=document.createElement('span');
+ status.className='mobile-render-status';
+ status.textContent=option.value?(opened?'\u2713 ABERTO':'NOVO'):'';
+ const name=document.createElement('span');
+ name.className='mobile-render-name';
+ name.textContent=option.dataset.renderLabel||option.textContent;
+ button.replaceChildren(status,name);
+}
+function refreshMobileRenderPicker(){
+ const options=Array.from(renderSelect.options);
+ const chosen=options.find(o=>o.value===renderSelect.value)||options[0];
+ if(chosen)mobileRenderText(mobileRenderToggle,chosen);
+ mobileRenderToggle.disabled=!options.some(o=>o.value);
+ if(mobileRenderToggle.disabled)closeMobileRenderPicker();
+ const focusedId=document.activeElement?.dataset?.renderId;
+ const buttons=options.filter(o=>o.value).map(option=>{
+  const button=document.createElement('button');
+  button.type='button';button.className='mobile-render-choice';
+  button.dataset.renderId=option.value;
+  button.setAttribute('aria-pressed',String(option.value===renderSelect.value));
+  mobileRenderText(button,option);
+  button.addEventListener('click',()=>{
+   renderSelect.value=option.value;
+   renderSelect.dispatchEvent(new Event('change',{bubbles:true}));
+   closeMobileRenderPicker(true);
+  });
+  return button;
+ });
+ mobileRenderChoices.replaceChildren(...buttons);
+ if(focusedId&&!mobileRenderChoices.hidden)buttons.find(b=>b.dataset.renderId===focusedId)?.focus();
+}
+refreshMobileRenderPicker();
 function refreshRenderHistory(){
  for(const option of renderSelect.options)styleRenderOption(option);
  renderSelect.classList.toggle('render-opened',openedRenderIds.has(renderSelect.value));
  renderSelect.classList.toggle('render-new',!!renderSelect.value&&!openedRenderIds.has(renderSelect.value));
+ refreshMobileRenderPicker();
 }
 function markRenderOpened(id){
  if(!id||openedRenderIds.has(id))return;
