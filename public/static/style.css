@@ -70,3 +70,8 @@ main,section,.live-panel,.live-grid,.live-grid>article,.render-watch,.render-inf
  .mobile-render-toggle:focus-visible,.mobile-render-choice:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 }
 a.repository-nav{text-decoration:none;font:inherit;font-size:14px}
+
+/* Sidebar always scrolls at small viewport heights and browser zoom. */
+.sidebar{overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:#404650 #121419}.sidebar>*{flex-shrink:0}.sidebar a.repository-nav{line-height:1.2}.sidebar .side-bottom{min-height:fit-content}
+@media(max-height:820px){.sidebar{padding-top:14px;padding-bottom:14px}.sidebar .brand{padding-bottom:12px}.sidebar .brand-mark{width:36px;height:36px}.sidebar .side-caption{padding-top:7px;padding-bottom:7px}.sidebar .channels-label{margin-top:7px}.sidebar .nav,.sidebar .channel-nav{padding:8px 10px;margin:2px 0;gap:9px}.sidebar .channel-nav img,.sidebar .all-avatar{width:29px;height:29px}.sidebar .side-bottom{padding-top:10px;padding-bottom:10px}}
+@media(max-height:560px){.sidebar{padding-top:8px;padding-bottom:8px}.sidebar .brand{padding-bottom:7px}.sidebar .nav,.sidebar .channel-nav{padding:5px 8px;margin:1px 0}.sidebar .side-caption{padding-top:4px;padding-bottom:4px}.sidebar .channels-label{margin-top:4px}.sidebar .channel-nav small{margin-top:2px}.sidebar .side-bottom{padding-top:8px}}
