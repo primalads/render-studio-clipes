@@ -1,6 +1,6 @@
 # Silas Vance — Repositório de transições
 Vídeos de ambiente originais (sem personagens), estilo Southern Gothic stop-motion. 5s, 24 fps, sem áudio ou sobreposição. Use somente cenas com status RENDERIZADA; planejadas ainda não existem como vídeo. Os movimentos abaixo são a direção prevista do prompt; confira os quadros reais quando necessário.
-Última atualização (Brasília): 2027-01-02T00:09-03:00
+Última atualização (Brasília): 2027-01-02T00:19-03:00
 
 ## T01 — Cemitério alagado [RENDERIZADA]
 cemitério | anoitecer | chuva constante e névoa baixa | plano geral em ângulo baixo | fixa
@@ -42,13 +42,13 @@ Prompt de animação: Heavy rain pours down through every layer of the scene, sl
 Vídeo: https://render-studio-clipes.pages.dev/transicoes/silas/T05.mp4
 Quadros: https://render-studio-clipes.pages.dev/transicoes/silas/T05-quadros.jpg
 
-## T06 — Varanda com lampião [AGUARDANDO RENDER]
+## T06 — Varanda com lampião [RENDERIZADA]
 casa velha, exterior | noite | garoa e vento | lateral, plano médio | fixa
 Lampião oscilante e chama móvel, sombras, gotas, folhas e trepadeiras, árvores, poças, nuvens e insetos.
 Tags: varanda, lampião, casa velha, noite, garoa, vento, trepadeira, âmbar, exterior, lateral
 Prompt de animação: The lantern sways slowly on its hook, its flame flickering behind the dirty glass, and the amber light and long post shadows swing together over the boards in perfect step with it. Outside the porch roof, fine drizzle falls through the blue darkness, and heavier drops fall one after another from the edge of the roof and splash on the railing and steps. Water slides down the vines, whose leaves shake in the wind, and the dead fern trembles. Beyond the railing the grass and trees sway, small puddles ripple with amber reflections, and dark clouds drift across the sky. Insects circle near the lantern. House, posts and railing stay rigid. Fixed camera. All of these movements happen together and continue without pause from the first frame to the last, each at its own natural speed. Overall exposure and color stay constant. Every solid structure keeps its exact shape and stays anchored in place. Handmade stop-motion miniature look, real physical weight, stable fine textures.
-
-
+Vídeo: https://render-studio-clipes.pages.dev/transicoes/silas/T06.mp4
+Quadros: https://render-studio-clipes.pages.dev/transicoes/silas/T06-quadros.jpg
 
 ## T07 — Copas de carvalho com musgo [AGUARDANDO RENDER]
 bosque | entardecer | vento seco, sem névoa | de baixo para cima | fixa
@@ -82,7 +82,7 @@ Prompt de animação: The fern frond rises and dips gently in a slow breeze, its
 
 
 
-## T11 — Portão de ferro do cemitério [ARTE EM PREPARAÇÃO]
+## T11 — Portão de ferro do cemitério [AGUARDANDO RENDER]
 cemitério | noite | névoa densa | altura dos olhos, frontal | aproximação muito lenta
 Névoa densa atravessando o portão, chama, sombras das barras, hera, capim, musgo, gotas no ferro e folhas; câmera aproxima lentamente.
 Tags: cemitério, portão, ferro, névoa densa, noite, lanterna, hera, âmbar, frontal, aproximação
@@ -90,7 +90,7 @@ Prompt de animação: The camera moves forward very slowly and smoothly toward t
 
 
 
-## T12 — Cruzes de madeira no capim [ARTE EM PREPARAÇÃO]
+## T12 — Cruzes de madeira no capim [AGUARDANDO RENDER]
 cemitério | dia nublado | vento, sem chuva | close em ângulo baixo | fixa
 Capim e sementes ondulando, cardos e samambaias vibrando, arame tremendo, copas ao vento, nuvens e sombras em deslocamento.
 Tags: cemitério, cruz de madeira, capim, vento, dia, nublado, close, ângulo baixo, sem névoa, líquen
@@ -98,7 +98,7 @@ Prompt de animação: A steady wind moves the tall grass in long waves, the near
 
 
 
-## T13 — Mausoléu com hera [ARTE EM PREPARAÇÃO]
+## T13 — Mausoléu com hera [AGUARDANDO RENDER]
 cemitério | anoitecer | garoa | lateral, plano médio | travelling lateral lento
 Travelling lateral lento, garoa, gotas no arco, poças e reflexos, água na porta, hera, flores, capim, musgo, lanterna, névoa e nuvens.
 Tags: cemitério, mausoléu, hera, garoa, anoitecer, lanterna, pedra, poças, lateral, travelling
@@ -106,7 +106,7 @@ Prompt de animação: The camera glides very slowly and smoothly to the right, p
 
 
 
-## T14 — Lápides vistas do alto [ARTE EM PREPARAÇÃO]
+## T14 — Lápides vistas do alto [AGUARDANDO RENDER]
 cemitério | noite de lua | névoa rasteira | plano alto | fixa
 Névoa rasteira percorrendo lápides, sombra das nuvens, capim e folhas, musgo, ondas no lago e reflexo lunar, lanterna tremeluzindo.
 Tags: cemitério, lápides, plano alto, noite, lua, névoa rasteira, lanterna, caminho, lago, sombras
@@ -114,7 +114,7 @@ Prompt de animação: Low ground fog flows slowly from left to right between the
 
 
 
-## T15 — Torre da igreja contra as nuvens [ARTE EM PREPARAÇÃO]
+## T15 — Torre da igreja contra as nuvens [AGUARDANDO RENDER]
 igreja sinistra, exterior | anoitecer | vento, sem chuva | ângulo muito baixo | fixa
 Nuvens de várias camadas, trepadeiras e ervas ao vento, folhas soltas, poeira e fibras, sombras nas tábuas; torre rígida.
 Tags: igreja, torre, cruz, céu, nuvens, vento, anoitecer, ângulo baixo, trepadeira, sem névoa
@@ -122,7 +122,7 @@ Prompt de animação: The immense sky moves without pause: low torn clouds pass 
 
 
 
-## T16 — Velas do altar [ARTE EM PREPARAÇÃO]
+## T16 — Velas do altar [AGUARDANDO RENDER]
 igreja sinistra, interior | noite | corrente de ar | macro | fixa
 Chamas oscilando, fumaça, cera escorrendo, sombras, ondulações e reflexos no recipiente, pétalas, cinzas e tecido ao vento.
 Tags: igreja, altar, velas, macro, noite, cera, chamas, fumaça, âmbar, interior
@@ -130,7 +130,7 @@ Prompt de animação: A slow draft crosses the altar from left to right. The fla
 
 
 
-## T17 — Corredor de papel descascado [ARTE EM PREPARAÇÃO]
+## T17 — Corredor de papel descascado [AGUARDANDO RENDER]
 casa velha, interior | noite | goteira e vento | frontal, em profundidade | aproximação muito lenta
 Aproximação no corredor, cortina e papel de parede ao vento, goteiras, reflexos, chamas, teias, água e poeira, galhos no exterior.
 Tags: casa velha, corredor, interior, papel de parede, goteira, noite, arandela, cortina, poças, aproximação
@@ -138,7 +138,7 @@ Prompt de animação: The camera moves forward very slowly and smoothly along th
 
 
 
-## T18 — Janela quebrada e cortina [ARTE EM PREPARAÇÃO]
+## T18 — Janela quebrada e cortina [AGUARDANDO RENDER]
 casa velha, interior | dia cinza | chuva | lateral, plano médio | fixa
 Chuva em vários planos, cortina ondulando, gotas no vidro e na poça, hera, árvores e capim, nuvens, chama, névoa e poeira.
 Tags: casa velha, janela, cortina, chuva, dia, interior, hera, lampião, lateral, poça
@@ -146,7 +146,7 @@ Prompt de animação: Rain falls steadily outside the window in several layers o
 
 
 
-## T19 — Escadaria tomada por trepadeiras [ARTE EM PREPARAÇÃO]
+## T19 — Escadaria tomada por trepadeiras [AGUARDANDO RENDER]
 casa velha, interior | entardecer | seco, poeira no ar | plano alto | fixa
 Trepadeiras, folhas, poeira nos raios de luz, sombras projetadas, teias e borda de tapete ao vento; escada rígida.
 Tags: casa velha, escadaria, trepadeira, interior, entardecer, poeira, feixes de luz, plano alto, folhas secas, âmbar
@@ -154,7 +154,7 @@ Prompt de animação: A dry breeze rises through the stairwell. The climbing vin
 
 
 
-## T20 — Mansão entre carvalhos [ARTE EM PREPARAÇÃO]
+## T20 — Mansão entre carvalhos [AGUARDANDO RENDER]
 casa velha, exterior | noite | chuva e névoa | plano geral | fixa
 Chuva, respingos e reflexos nos sulcos, água saindo do telhado e sacada, galhos e musgo, capim, hera, neblina, luzes de janelas e nuvens.
 Tags: casa velha, mansão, exterior, noite, chuva, névoa, carvalhos, janela acesa, colunas, plano geral
@@ -162,82 +162,82 @@ Prompt de animação: Rain falls continuously through all layers of the scene, l
 
 
 
-## T21 — Calha e telhado de zinco [PLANEJADA]
+## T21 — Calha e telhado de zinco [ARTE EM PREPARAÇÃO]
 detalhe ambiental | dia cinza | chuva forte | close | fixa
-Prompt detalhado ainda não disponível.
+Aguaceiro sobre zinco, água descendo pela calha e barril, respingos e bolhas, musgo e samambaias, árvores, nuvens e reflexos metálicos.
+Tags: calha, telhado, zinco, chuva forte, dia, barril, ferrugem, close, água, sem névoa
+Prompt de animação: Heavy rain strikes the tin roof, every drop bursting into a small spray, and water runs down each groove of the metal in fast shining streams toward the gutter. The gutter overflows along its rim in a trembling curtain, and a thicker stream pours from the broken seam into the full barrel below, making deep ripples, bubbles and splashes while the surface spills over the side and slides down the zinc. Moss and tiny ferns bounce under the drops. Thin water trails move down the wooden wall. Behind, the blurred trees sway with the gusts, rain falls in softer layers and gray clouds drift slowly. Silver and amber reflections slide constantly over the wet metal. Roof, gutter and barrel stay rigid. Fixed camera. All of these movements happen together and continue without pause from the first frame to the last, each at its own natural speed. Overall exposure and color stay constant. Every solid structure keeps its exact shape and stays anchored in place. Handmade stop-motion miniature look, real physical weight, stable fine textures.
 
 
 
-
-
-## T22 — Cais podre no lago [PLANEJADA]
+## T22 — Cais podre no lago [ARTE EM PREPARAÇÃO]
 lago | noite de lua | calmo, sem névoa | rente à água | fixa
-Prompt detalhado ainda não disponível.
+Ondas e reflexos da lua, barco balançando, corda tensionando, gotas caindo do cais, musgo, juncos e nuvens suaves.
+Tags: lago, cais, barco, noite, lua, reflexos, água, calmo, sem névoa, rente à água
+Prompt de animação: Slow gentle waves cross the lake toward the camera, rising and falling against the algae on the posts and leaving a shining wet line each time. The silver path of moonlight breaks into hundreds of moving pieces and joins again, and the dark mirror of the pier bends with the same waves. The half-sunken rowboat rocks slowly, its rope tightening and loosening, while the frayed rope on the near post swings lightly. Small drops fall from under the planks and send rings outward. On the far shore the moss sways in a soft breeze, reeds lean, and the tiny amber light and its reflection waver together. Thin clouds slide slowly past the moon with the light remaining soft and even. Pier and posts stay rigid. Fixed camera. All of these movements happen together and continue without pause from the first frame to the last, each at its own natural speed. Overall exposure and color stay constant. Every solid structure keeps its exact shape and stays anchored in place. Handmade stop-motion miniature look, real physical weight, stable fine textures.
 
 
 
-
-
-## T23 — Lentilhas-d'água e vitórias-régias [PLANEJADA]
+## T23 — Lentilhas-d'água e vitórias-régias [ARTE EM PREPARAÇÃO]
 pântano | dia | garoa | close do alto | fixa
-Prompt detalhado ainda não disponível.
+Garoa, círculos na água, gotas rolando nas vitórias-régias, lentilhas flutuantes, flores, juncos, bolhas e nuvens refletidas.
+Tags: pântano, lentilha-d'água, vitória-régia, garoa, dia, plano alto, close, verde, reflexos, flores
+Prompt de animação: Light drizzle falls over the whole surface, each fine drop making a tiny ring in the black channels, where the rings cross and shake the reflections of sky and branches. On the lily pads, drops gather into shining beads that roll toward the center, join and spill over the edge. The pads rise and fall with slow low waves and turn slightly on their stems, and the pale lilies nod. Thousands of duckweed leaves drift together from left to right, opening and closing narrow paths of dark water, carrying the amber leaves with them. Reeds at right bend in the breeze and drip, small bubbles rise beside the log and burst, and the reflected clouds move slowly across the water. The log stays fixed. Fixed camera. All of these movements happen together and continue without pause from the first frame to the last, each at its own natural speed. Overall exposure and color stay constant. Every solid structure keeps its exact shape and stays anchored in place. Handmade stop-motion miniature look, real physical weight, stable fine textures.
 
 
 
-
-
-## T24 — Canal entre ciprestes [PLANEJADA]
+## T24 — Canal entre ciprestes [ARTE EM PREPARAÇÃO]
 pântano | anoitecer | névoa média | frontal, sobre a água | travelling lento para a frente
-Prompt detalhado ainda não disponível.
+Travelling pelo canal, água fluindo e reflexos, folhas flutuantes, névoa, musgo, samambaias, gotas, insetos e luz filtrada.
+Tags: pântano, canal, ciprestes, névoa, anoitecer, travelling, musgo, água, âmbar, profundidade
+Prompt de animação: The camera travels forward very slowly and smoothly above the channel, so the nearest trunks pass toward the edges of the frame while the distant ones grow slightly. The black water flows gently toward the camera with long soft ripples that bend the reflections of trunks and amber glow, and floating leaves drift past at the same pace. Medium fog slides between the trees from left to right, opening small clear spaces and closing them again. Long moss sways overhead and trails in the breeze, ferns tremble on the roots, and single drops fall from the branches, making rings along the channel. Small insects move through the amber light at different depths, and patches of evening sky shift between the moving leaves. Trunks, roots and branch stay rooted and rigid. All of these movements happen together and continue without pause from the first frame to the last, each at its own natural speed. Overall exposure and color stay constant. Every solid structure keeps its exact shape and stays anchored in place. Handmade stop-motion miniature look, real physical weight, stable fine textures.
 
 
 
-
-
-## T25 — Clareira de vaga-lumes [PLANEJADA]
+## T25 — Clareira de vaga-lumes [ARTE EM PREPARAÇÃO]
 bosque | noite | céu limpo, brisa leve | plano geral | fixa
-Prompt detalhado ainda não disponível.
+Vaga-lumes em trajetórias independentes, luz esverdeada pulsando, capim, flores, musgo, folhas, pólen, estrelas e nuvem fina.
+Tags: bosque, clareira, vaga-lumes, noite, céu limpo, capim, flores, musgo, plano geral, sem névoa
+Prompt de animação: Dozens of fireflies wander slowly through the clearing on separate curved paths, near ones passing large and soft, distant ones tiny between the trunks. Each glow rises and fades gradually at its own rhythm, and its green-gold light touches the grass, flowers and mushrooms beneath it as it passes. A light breeze moves over the clearing, bending the tall grass in gentle waves, and the white flowers nod a moment later. Long moss sways at the edge of the forest and high leaves flutter against the sky. Fine pollen drifts through the cool light. The thin cloud slides slowly across the stars, which shimmer faintly. Fallen trunk, mushrooms and tree trunks stay rooted in place. Fixed camera. All of these movements happen together and continue without pause from the first frame to the last, each at its own natural speed. Overall exposure and color stay constant. Every solid structure keeps its exact shape and stays anchored in place. Handmade stop-motion miniature look, real physical weight, stable fine textures.
 
 
 
-
-
-## T26 — Riacho entre raízes [PLANEJADA]
+## T26 — Riacho entre raízes [ARTE EM PREPARAÇÃO]
 bosque | dia | depois da chuva | macro rente ao chão | fixa
-Prompt detalhado ainda não disponível.
+Corrente de água e pequena queda, espuma, bolhas, reflexos, folhas carregadas pelo riacho, gotas, samambaias, capim e sombras.
+Tags: bosque, riacho, raízes, dia, pós-chuva, macro, musgo, água corrente, folhas, samambaia
+Prompt de animação: Clear water runs without pause from the background toward the camera, dividing around stones and sliding over the low root in a small shining waterfall. In the foreground pool it makes foam, bubbles and crossing ripples, and the reflections of leaves and daylight stretch and break on the surface. Fallen leaves are carried down the stream, turn once in the pool and drift out of frame. Drops left by the rain fall from ferns and moss at irregular intervals, each making its own ring. Tiny ferns bounce and sway, thin grass trembles along the edge of the current, and the spots of light move over bark and stones as the branches above shift in the breeze. Fine moisture floats among the distant trunks. Roots and stones stay fixed. Fixed camera. All of these movements happen together and continue without pause from the first frame to the last, each at its own natural speed. Overall exposure and color stay constant. Every solid structure keeps its exact shape and stays anchored in place. Handmade stop-motion miniature look, real physical weight, stable fine textures.
 
 
 
-
-
-## T27 — Encruzilhada de lama [PLANEJADA]
+## T27 — Encruzilhada de lama [ARTE EM PREPARAÇÃO]
 estrada de lama | anoitecer | ventania, sem chuva | plano geral em ângulo baixo | fixa
-Prompt detalhado ainda não disponível.
+Ventania sobre estrada e capim, folhas, palha e poeira, arame, galhos, poças, nuvens e sombras deslocando.
+Tags: estrada, encruzilhada, lama, anoitecer, ventania, poste, capim, nuvens, ângulo baixo, sem névoa
+Prompt de animação: A strong wind crosses the whole landscape from left to right. Tall dry weeds lie down in long waves and rise again, clumps of grass shake in the foreground, and dry leaves, straw and dust race along the mud roads at different distances from the camera. The loose wire on the post swings and taps lightly, and broken strands tremble on the fence. Leafless branches bend and spring back. The puddles are covered with quick wind ripples that scatter the amber and blue reflections of the sky. Huge clouds travel steadily overhead, lower ones faster than the high ones, and their soft shadows pass over the fields and roads. Post, bracket and fence posts stay upright and rigid. Fixed camera. All of these movements happen together and continue without pause from the first frame to the last, each at its own natural speed. Overall exposure and color stay constant. Every solid structure keeps its exact shape and stays anchored in place. Handmade stop-motion miniature look, real physical weight, stable fine textures.
 
 
 
-
-
-## T28 — Ponte de madeira em ruínas [PLANEJADA]
+## T28 — Ponte de madeira em ruínas [ARTE EM PREPARAÇÃO]
 pântano | noite | névoa densa | lateral | travelling lateral lento
-Prompt detalhado ainda não disponível.
+Travelling lateral, neblina através da ponte, lampião oscilante e reflexo, trepadeiras, juncos, musgo, gotas e ondas.
+Tags: pântano, ponte, ruína, noite, névoa densa, lanterna, travelling, lateral, trepadeiras, água
+Prompt de animação: The camera glides very slowly and smoothly to the right, parallel to the bridge, so reeds and the dead trunk in the foreground pass faster than the trestles, and the distant cypresses hardly change position. Dense fog flows through the open trestles from the background toward the camera in thick uneven layers, hiding and revealing the broken section. The lantern sways gently, its flame flickers, and the amber halo swells and narrows inside the fog while its reflection trembles on the water. Hanging vines swing beneath the boards, reeds bend, and moss moves on the far trees. Drops fall from the wet wood into the swamp, making rings that cross the slow dark ripples. Fine droplets drift through the light. Bridge, trestles and railing stay rigid. All of these movements happen together and continue without pause from the first frame to the last, each at its own natural speed. Overall exposure and color stay constant. Every solid structure keeps its exact shape and stays anchored in place. Handmade stop-motion miniature look, real physical weight, stable fine textures.
 
 
 
-
-
-## T29 — Temporal sobre o lago [PLANEJADA]
+## T29 — Temporal sobre o lago [ARTE EM PREPARAÇÃO]
 tempestade | noite | chuva pesada e ventania | plano geral | fixa
-Prompt detalhado ainda não disponível.
+Chuva intensa em camadas, ondas e espuma, salpicos nos postes, ciprestes e capim ao vento, lampião e reflexo, água do telhado e nuvens.
+Tags: tempestade, lago, noite, chuva forte, ondas, ventania, ciprestes, casa de barcos, âmbar, plano geral
+Prompt de animação: Heavy rain drives across the scene from left to right in moving sheets, large drops streaking past the camera and finer rain sweeping over the far shore. Choppy waves roll across the lake one after another, rising, folding into foam and breaking against the boathouse posts with bursts of spray, while countless drops roughen the water between them. The cypress branches strain and recover in the gusts, moss whips sideways, and leaves are torn away and carried over the lake. Reeds in the foreground bend low and spring back. The amber lamp swings under the roof, and its broken reflection jumps over the waves in step with it. Water pours from the boathouse roof. Dense clouds churn and travel quickly above, with the dim light remaining even. Boathouse, posts and trunks stay firmly anchored. Fixed camera. All of these movements happen together and continue without pause from the first frame to the last, each at its own natural speed. Overall exposure and color stay constant. Every solid structure keeps its exact shape and stays anchored in place. Handmade stop-motion miniature look, real physical weight, stable fine textures.
 
 
 
-
-
-## T30 — Luz de lampião na poça [PLANEJADA]
+## T30 — Luz de lampião na poça [ARTE EM PREPARAÇÃO]
 detalhe ambiental | noite | chuva | macro de cima | fixa
-Prompt detalhado ainda não disponível.
-
-
+Chuva formando coroas e círculos na poça, reflexo de lampião oscilando, nuvens e galhos refletidos, folha flutuante, riachos e capim.
+Tags: poça, lampião, reflexo, chuva, noite, macro, de cima, pedras, folha, âmbar
+Prompt de animação: Rain falls straight into the puddle, each drop making a small crown and a quick ring, and the rings spread, cross and bounce from the stones. The reflected lantern sways slowly from side to side, breaks into trembling amber pieces with every impact and gathers again, its flame flickering inside the reflection. The reflected branches shiver and dark clouds pass behind them on the water. The floating oak leaf turns, rocks and drifts a little, pushed by the drops. Thin streams run between the stones and feed the edge of the puddle, carrying grains of mud. Blades of grass bounce when they are struck, drops burst into fine spray on the stones, and warm light slides over their wet surfaces in step with the lantern. Stones stay fixed. Fixed camera. All of these movements happen together and continue without pause from the first frame to the last, each at its own natural speed. Overall exposure and color stay constant. Every solid structure keeps its exact shape and stays anchored in place. Handmade stop-motion miniature look, real physical weight, stable fine textures.
 
 
