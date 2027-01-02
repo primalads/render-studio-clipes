@@ -1,6 +1,6 @@
 # Silas Vance — Repositório de transições
 Vídeos de ambiente originais (sem personagens), estilo Southern Gothic stop-motion. 5s, 24 fps, sem áudio ou sobreposição. Use somente cenas com status RENDERIZADA; planejadas ainda não existem como vídeo. Os movimentos abaixo são a direção prevista do prompt; confira os quadros reais quando necessário.
-Última atualização (Brasília): 2027-01-02T00:28-03:00
+Última atualização (Brasília): 2027-01-02T00:57-03:00
 
 ## T01 — Cemitério alagado [RENDERIZADA]
 cemitério | anoitecer | chuva constante e névoa baixa | plano geral em ângulo baixo | fixa
@@ -58,29 +58,29 @@ Prompt de animação: A strong dry wind moves through the whole canopy. Long cur
 Vídeo: https://render-studio-clipes.pages.dev/transicoes/silas/T07.mp4
 Quadros: https://render-studio-clipes.pages.dev/transicoes/silas/T07-quadros.jpg
 
-## T08 — Nave abandonada [AGUARDANDO RENDER]
+## T08 — Nave abandonada [RENDERIZADA]
 igreja sinistra, interior | dia | chuva entrando por goteiras | plano geral central | aproximação muito lenta
 Goteiras no teto, respingos, reflexos, hera, chama e brilho, nuvens, poeira e névoa; aproximação lenta.
 Tags: igreja, interior, nave, goteira, velas, dia, chuva, hera, reflexos, aproximação
 Prompt de animação: The camera moves forward very slowly and smoothly along the aisle, a short distance. Rain falls in thin lines through the holes in the roof, glowing softly inside the pale light shafts, and strikes the flooded aisle, making splashes and overlapping rings that bend the reflections of the windows and candles. Separate leaks drip from the rafters onto the pews. Hanging ivy sways and its leaves tremble under the drops. At the altar the candle flames lean and recover, and their amber glow shifts over the stone. Rainwater runs down the cracked windows, gray clouds pass above the open roof, and dust and fine mist drift through the light at several depths. Pews, altar, cross and walls stay rigid. All of these movements happen together and continue without pause from the first frame to the last, each at its own natural speed. Overall exposure and color stay constant. Every solid structure keeps its exact shape and stays anchored in place. Handmade stop-motion miniature look, real physical weight, stable fine textures.
+Vídeo: https://render-studio-clipes.pages.dev/transicoes/silas/T08.mp4
+Quadros: https://render-studio-clipes.pages.dev/transicoes/silas/T08-quadros.jpg
 
-
-
-## T09 — Tempestade chegando ao brejo [AGUARDANDO RENDER]
+## T09 — Tempestade chegando ao brejo [RENDERIZADA]
 tempestade | fim de tarde | ventania e cortina de chuva distante | panorâmico alto | fixa
 Nuvens de tempestade, cortina de chuva distante, ondas de vento na grama, ondulações, reflexos, ciprestes e sombras móveis.
 Tags: tempestade, brejo, panorâmica, nuvens, vento, fim de tarde, capim, canais, plano alto, tensão
 Prompt de animação: The huge storm clouds roll steadily toward the camera, their lower edges turning and folding slowly, while higher clouds slide sideways behind them. On the left horizon the gray curtain of rain advances and sways with the wind. Strong gusts run over the marsh in long visible waves, pressing down the tall grass from left to right, one wave after another, from the far distance to the foreground. The water in the channels is covered with moving wind ripples that scatter the amber and blue reflections. The cypresses bend slightly at their tips, torn leaves and grass seeds fly through the foreground, and cloud shadows travel over the land. The shack stays firm. Fixed camera. All of these movements happen together and continue without pause from the first frame to the last, each at its own natural speed. Overall exposure and color stay constant. Every solid structure keeps its exact shape and stays anchored in place. Handmade stop-motion miniature look, real physical weight, stable fine textures.
+Vídeo: https://render-studio-clipes.pages.dev/transicoes/silas/T09.mp4
+Quadros: https://render-studio-clipes.pages.dev/transicoes/silas/T09-quadros.jpg
 
-
-
-## T10 — Samambaia depois da chuva [AGUARDANDO RENDER]
+## T10 — Samambaia depois da chuva [RENDERIZADA]
 detalhe ambiental | noite azulada | gotas residuais e névoa ao fundo | macro lateral | fixa
 Samambaia balançando, gotas rolando e caindo, círculos e reflexos na água, umidade, névoa, musgo e luz âmbar.
 Tags: macro, samambaia, gotas, noite, pós-chuva, bosque, verde, poça, névoa, detalhe
 Prompt de animação: The fern frond rises and dips gently in a slow breeze, its small leaves quivering one after another. Water drops slide along the central stem, join into larger drops, hang at the leaf tips and fall one by one into the black pool below, each making a clear splash and widening rings. The reflections of the amber points stretch and tremble on the water and shimmer inside the hanging drops. Moss on the root glistens as thin water runs over it. Behind, out of focus, fog slides slowly from right to left between the trunks, hanging moss sways, the amber points waver softly, and fine moisture floats through the air in front of and behind the frond. The root stays fixed. Fixed camera. All of these movements happen together and continue without pause from the first frame to the last, each at its own natural speed. Overall exposure and color stay constant. Every solid structure keeps its exact shape and stays anchored in place. Handmade stop-motion miniature look, real physical weight, stable fine textures.
-
-
+Vídeo: https://render-studio-clipes.pages.dev/transicoes/silas/T10.mp4
+Quadros: https://render-studio-clipes.pages.dev/transicoes/silas/T10-quadros.jpg
 
 ## T11 — Portão de ferro do cemitério [AGUARDANDO RENDER]
 cemitério | noite | névoa densa | altura dos olhos, frontal | aproximação muito lenta

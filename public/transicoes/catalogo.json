@@ -1,7 +1,7 @@
 {
   "channel": "Silas Vance",
-  "updated": "2027-01-02T00:28-03:00",
-  "completed": 7,
+  "updated": "2027-01-02T00:57-03:00",
+  "completed": 10,
   "total": 30,
   "scenes": [
     {
@@ -196,7 +196,7 @@
     {
       "id": "T08",
       "title": "Nave abandonada",
-      "status": "AGUARDANDO RENDER",
+      "status": "RENDERIZADA",
       "duration_s": 5,
       "theme": "igreja sinistra, interior",
       "time_of_day": "dia",
@@ -217,13 +217,13 @@
         "reflexos",
         "aproximação"
       ],
-      "video": null,
-      "frames": null
+      "video": "https://render-studio-clipes.pages.dev/transicoes/silas/T08.mp4",
+      "frames": "https://render-studio-clipes.pages.dev/transicoes/silas/T08-quadros.jpg"
     },
     {
       "id": "T09",
       "title": "Tempestade chegando ao brejo",
-      "status": "AGUARDANDO RENDER",
+      "status": "RENDERIZADA",
       "duration_s": 5,
       "theme": "tempestade",
       "time_of_day": "fim de tarde",
@@ -244,13 +244,13 @@
         "plano alto",
         "tensão"
       ],
-      "video": null,
-      "frames": null
+      "video": "https://render-studio-clipes.pages.dev/transicoes/silas/T09.mp4",
+      "frames": "https://render-studio-clipes.pages.dev/transicoes/silas/T09-quadros.jpg"
     },
     {
       "id": "T10",
       "title": "Samambaia depois da chuva",
-      "status": "AGUARDANDO RENDER",
+      "status": "RENDERIZADA",
       "duration_s": 5,
       "theme": "detalhe ambiental",
       "time_of_day": "noite azulada",
@@ -271,8 +271,8 @@
         "névoa",
         "detalhe"
       ],
-      "video": null,
-      "frames": null
+      "video": "https://render-studio-clipes.pages.dev/transicoes/silas/T10.mp4",
+      "frames": "https://render-studio-clipes.pages.dev/transicoes/silas/T10-quadros.jpg"
     },
     {
       "id": "T11",
