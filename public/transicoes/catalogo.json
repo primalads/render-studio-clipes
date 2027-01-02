@@ -1,7 +1,7 @@
 {
   "channel": "Silas Vance",
-  "updated": "2027-01-02T00:19-03:00",
-  "completed": 6,
+  "updated": "2027-01-02T00:28-03:00",
+  "completed": 7,
   "total": 30,
   "scenes": [
     {
@@ -169,7 +169,7 @@
     {
       "id": "T07",
       "title": "Copas de carvalho com musgo",
-      "status": "AGUARDANDO RENDER",
+      "status": "RENDERIZADA",
       "duration_s": 5,
       "theme": "bosque",
       "time_of_day": "entardecer",
@@ -190,8 +190,8 @@
         "sem névoa",
         "nuvens"
       ],
-      "video": null,
-      "frames": null
+      "video": "https://render-studio-clipes.pages.dev/transicoes/silas/T07.mp4",
+      "frames": "https://render-studio-clipes.pages.dev/transicoes/silas/T07-quadros.jpg"
     },
     {
       "id": "T08",
@@ -547,7 +547,7 @@
     {
       "id": "T21",
       "title": "Calha e telhado de zinco",
-      "status": "ARTE EM PREPARAÇÃO",
+      "status": "AGUARDANDO RENDER",
       "duration_s": 5,
       "theme": "detalhe ambiental",
       "time_of_day": "dia cinza",
@@ -574,7 +574,7 @@
     {
       "id": "T22",
       "title": "Cais podre no lago",
-      "status": "ARTE EM PREPARAÇÃO",
+      "status": "AGUARDANDO RENDER",
       "duration_s": 5,
       "theme": "lago",
       "time_of_day": "noite de lua",
@@ -601,7 +601,7 @@
     {
       "id": "T23",
       "title": "Lentilhas-d'água e vitórias-régias",
-      "status": "ARTE EM PREPARAÇÃO",
+      "status": "AGUARDANDO RENDER",
       "duration_s": 5,
       "theme": "pântano",
       "time_of_day": "dia",
@@ -628,7 +628,7 @@
     {
       "id": "T24",
       "title": "Canal entre ciprestes",
-      "status": "ARTE EM PREPARAÇÃO",
+      "status": "AGUARDANDO RENDER",
       "duration_s": 5,
       "theme": "pântano",
       "time_of_day": "anoitecer",
@@ -655,7 +655,7 @@
     {
       "id": "T25",
       "title": "Clareira de vaga-lumes",
-      "status": "ARTE EM PREPARAÇÃO",
+      "status": "AGUARDANDO RENDER",
       "duration_s": 5,
       "theme": "bosque",
       "time_of_day": "noite",
@@ -682,7 +682,7 @@
     {
       "id": "T26",
       "title": "Riacho entre raízes",
-      "status": "ARTE EM PREPARAÇÃO",
+      "status": "AGUARDANDO RENDER",
       "duration_s": 5,
       "theme": "bosque",
       "time_of_day": "dia",
@@ -709,7 +709,7 @@
     {
       "id": "T27",
       "title": "Encruzilhada de lama",
-      "status": "ARTE EM PREPARAÇÃO",
+      "status": "AGUARDANDO RENDER",
       "duration_s": 5,
       "theme": "estrada de lama",
       "time_of_day": "anoitecer",
@@ -736,7 +736,7 @@
     {
       "id": "T28",
       "title": "Ponte de madeira em ruínas",
-      "status": "ARTE EM PREPARAÇÃO",
+      "status": "AGUARDANDO RENDER",
       "duration_s": 5,
       "theme": "pântano",
       "time_of_day": "noite",
@@ -763,7 +763,7 @@
     {
       "id": "T29",
       "title": "Temporal sobre o lago",
-      "status": "ARTE EM PREPARAÇÃO",
+      "status": "AGUARDANDO RENDER",
       "duration_s": 5,
       "theme": "tempestade",
       "time_of_day": "noite",
@@ -790,7 +790,7 @@
     {
       "id": "T30",
       "title": "Luz de lampião na poça",
-      "status": "ARTE EM PREPARAÇÃO",
+      "status": "AGUARDANDO RENDER",
       "duration_s": 5,
       "theme": "detalhe ambiental",
       "time_of_day": "noite",
